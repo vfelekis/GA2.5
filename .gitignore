@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Downloaded mesh files
+*.msh
+
+# VS Code settings
+.vscode/
